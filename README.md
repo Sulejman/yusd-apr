@@ -12,7 +12,7 @@ Tracks daily and weekly APR of the Aegis YUSD staking vault.
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone git@github.com:Sulejman/yusd-apr.git
 cd yusd-apr
 
 # Configure environment
